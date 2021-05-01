@@ -1,6 +1,6 @@
 # Johdanto
 
-# Tarvitset
+# Tarvikkeet
 
 # Vaiheet
 
